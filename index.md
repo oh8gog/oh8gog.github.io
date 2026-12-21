@@ -13,3 +13,5 @@ for i in range(5):
 ```
 
 Use single backticks for `inline_code`.
+
+[3D math notes](3d_math_notes.md)
