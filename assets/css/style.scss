@@ -2,8 +2,16 @@
 ---
 @import "{{ site.theme }}";
 
+/* Apply to standard text and headings */
 body {
-  font-family: Inter, monospace; 
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-size: 10px;
-  line-height: 1.5;
+  line-height: 1.0;
+}
+
+/* Apply to inline code and fenced code blocks */
+code, pre {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 10px;
+  line-height: 1.0;
 }
